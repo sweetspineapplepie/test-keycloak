@@ -1,0 +1,255 @@
+/* RESET & BASE - LIGHT MODE (SHADCN DEFAULT) */
+body, .login-pf body {
+    background-color: #ffffff !important; /* pure white */
+    background-image: none !important;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #0f172a !important; /* slate-900 */
+    margin: 0;
+}
+
+/* KOTAK CARD SHADCN LIGHT */
+.card-pf, .login-pf-page .card-pf {
+    border-top: none !important;
+    border: 1px solid #e2e8f0 !important; /* slate-200 */
+    border-radius: 0.5rem !important; /* rounded-lg */
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1) !important; /* shadow-sm */
+    background-color: #ffffff !important;
+    padding: 2.5rem 2rem !important;
+    width: 100% !important;
+    max-width: 400px !important;
+    margin: auto !important;
+}
+
+/* HEADER & TITLE */
+#kc-header, #kc-header-wrapper { display: none !important; } /* Sembunyikan tulisan myrealm besar */
+
+/* Memanipulasi Judul Utama menjadi "Login to your account" */
+#kc-page-title {
+    font-size: 0 !important; /* Sembunyikan teks asli */
+    margin-top: 0 !important;
+    margin-bottom: 0.5rem !important;
+    line-height: 1 !important;
+    text-align: left !important;
+}
+#kc-page-title::before {
+    content: "Login to your account";
+    font-size: 1.25rem !important; /* text-xl */
+    font-weight: 600 !important;
+    color: #0f172a !important; /* slate-900 */
+    letter-spacing: -0.025em !important;
+}
+
+/* SUBTITLE / DESCRIPTION */
+.instruction, #kc-page-title::after {
+    content: "Enter your email below to login to your account";
+    display: block !important;
+    font-size: 0.875rem !important; /* text-sm */
+    font-weight: 400 !important;
+    color: #64748b !important; /* slate-500 */
+    text-align: left !important;
+    margin-top: 0.375rem !important;
+    white-space: pre-wrap !important;
+}
+
+/* FLEX ORDERING UNTUK MEMINDAHKAN GOOGLE KE BAWAH */
+#kc-content-wrapper {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+#kc-form { order: 1 !important; margin-top: 1.5rem !important; }
+#kc-social-providers { order: 2 !important; margin-top: 0.5rem !important; }
+#kc-info { order: 3 !important; text-align: center !important; margin-top: 1.5rem !important; } /* Register link */
+
+/* FORM LABELS */
+.pf-c-form__label, .pf-v5-c-form__label, label {
+    color: #0f172a !important; /* slate-900 */
+    font-size: 0.875rem !important; /* text-sm */
+    font-weight: 500 !important;
+    margin-bottom: 0.5rem !important;
+    text-align: left !important;
+    padding: 0 !important;
+    line-height: 1 !important;
+    display: block !important;
+}
+.pf-c-form__label-text, .pf-v5-c-form__label-text {
+    font-weight: 500 !important;
+}
+
+/* INPUTS */
+input[type="text"], input[type="password"], input[type="email"], .pf-c-form-control, .pf-v5-c-form-control {
+    border-radius: 0.375rem !important; /* rounded-md */
+    border: 1px solid #e2e8f0 !important; /* slate-200 */
+    padding: 0.5rem 0.75rem !important;
+    font-size: 0.875rem !important; /* text-sm */
+    box-shadow: none !important;
+    background-color: transparent !important;
+    color: #0f172a !important; /* slate-900 */
+    height: 2.25rem !important; /* h-9 */
+    transition: border-color 0.15s, box-shadow 0.15s !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+input::placeholder {
+    color: #94a3b8 !important; /* slate-400 */
+}
+
+input:focus {
+    outline: none !important;
+    border-color: #0f172a !important; /* outline-ring hitam */
+    box-shadow: 0 0 0 1px #0f172a !important;
+}
+
+/* FORGOT PASSWORD FLOATING RIGHT */
+/* Hapus absolute form-options yang berantakan, kita paskan forgot password saja */
+#kc-form-options {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#kc-form-reset-pswd {
+    text-align: right !important;
+    margin-top: -3.5rem !important; /* Tarik ke atas menabrak label */
+    margin-bottom: 2rem !important; /* Beri jarak untuk input di bawahnya */
+    position: relative !important;
+    z-index: 10 !important;
+}
+
+#kc-form-reset-pswd a {
+    font-size: 0.875rem !important;
+    color: #0f172a !important; /* slate-900 */
+    text-decoration: none !important;
+    font-weight: 400 !important;
+}
+
+#kc-form-reset-pswd a:hover { 
+    text-decoration: underline !important;
+    text-underline-offset: 4px !important;
+}
+
+/* REMEMBER ME (Sembunyikan) */
+#kc-form-options .pf-c-check, #kc-form-options .pf-v5-c-check, .checkbox { display: none !important; }
+
+/* KEMBALI KE LOGIN (Reset Password Screen) */
+/* Reset posisinya agar rapi di tengah */
+#kc-form-options a {
+    display: inline-block !important;
+    font-size: 0.875rem !important;
+    color: #0f172a !important;
+    text-align: center !important;
+    margin-top: 1rem !important;
+    text-decoration: underline !important;
+    width: 100% !important;
+}
+
+/* SIGN IN BUTTON & SUBMIT (BLACK) */
+input[type="submit"], button[type="submit"], .pf-c-button.pf-m-primary, .pf-v5-c-button.pf-m-primary {
+    background-color: #0f172a !important; /* slate-900 */
+    color: #f8fafc !important; /* slate-50 */
+    border: none !important;
+    border-radius: 0.375rem !important; /* rounded-md */
+    font-weight: 500 !important;
+    font-size: 0.875rem !important; /* text-sm */
+    padding: 0.5rem 1rem !important;
+    height: 2.25rem !important; /* h-9 */
+    text-shadow: none !important;
+    background-image: none !important;
+    width: 100% !important;
+    margin-top: 1rem !important;
+    transition: background-color 0.15s !important;
+    cursor: pointer !important;
+}
+
+input[type="submit"]:hover, button[type="submit"]:hover, .pf-c-button.pf-m-primary:hover, .pf-v5-c-button.pf-m-primary:hover {
+    background-color: #1e293b !important; /* slate-800 */
+}
+
+/* Sembunyikan Header Bawaan "Or sign in with" dari Keycloak */
+#kc-social-providers h2, #kc-social-providers hr {
+    display: none !important;
+}
+#kc-social-providers ul {
+    padding: 0 !important;
+    margin: 0 !important;
+    list-style: none !important;
+}
+#kc-social-providers li {
+    width: 100% !important;
+}
+
+/* SEPARATOR BARU */
+#kc-social-providers::before {
+    content: "Or continue with" !important;
+    display: flex !important;
+    align-items: center !important;
+    text-align: center !important;
+    font-size: 0.75rem !important;
+    color: #64748b !important;
+    text-transform: uppercase !important;
+    margin: 1.5rem 0 !important;
+}
+#kc-social-providers::before::before,
+#kc-social-providers::before::after {
+    content: "" !important;
+    flex: 1 !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+#kc-social-providers::before::before { margin-right: 0.5rem !important; }
+#kc-social-providers::before::after { margin-left: 0.5rem !important; }
+
+/* GOOGLE BUTTON (OUTLINE LIGHT) */
+#kc-social-providers a, .zocial {
+    background-color: #ffffff !important;
+    color: #0f172a !important; /* slate-900 */
+    border: 1px solid #e2e8f0 !important; /* slate-200 */
+    border-radius: 0.375rem !important;
+    font-weight: 500 !important;
+    font-size: 0.875rem !important;
+    text-shadow: none !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+    background-image: none !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    height: 2.25rem !important;
+    width: 100% !important;
+    margin: 0 !important;
+    transition: background-color 0.15s !important;
+    text-decoration: none !important;
+}
+
+#kc-social-providers a:hover, .zocial:hover {
+    background-color: #f1f5f9 !important; /* slate-100 */
+}
+
+#kc-social-providers i {
+    display: none !important; /* Sembunyikan ikon bawaan jika merusak layout */
+}
+
+/* REGISTER LINK FOOTER */
+#kc-registration {
+    font-size: 0.875rem !important;
+    color: #64748b !important; /* slate-500 */
+}
+#kc-registration span {
+    font-size: 0 !important; /* Sembunyikan teks asli tanpa merusak link di dalamnya */
+}
+#kc-registration span::before {
+    content: "Don't have an account? " !important;
+    font-size: 0.875rem !important;
+}
+#kc-registration a {
+    color: #0f172a !important; /* slate-900 */
+    font-weight: 500 !important;
+    font-size: 0.875rem !important;
+    text-decoration: underline !important;
+    text-underline-offset: 4px !important;
+}
+#kc-registration a:hover {
+    color: #334155 !important;
+}

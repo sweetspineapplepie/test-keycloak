@@ -1,0 +1,19 @@
+
+
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.6.3
+    container_name: local-keycloak
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin
+      KC_IMPORT_REPLACE_PLACEHOLDERS: "true"
+    ports:
+      - "8080:8080"
+    command: start-dev --import-realm
+    volumes:
+      - ./keycloak-data:/opt/keycloak/data/import
+      - ./keycloak-theme/my-style:/opt/keycloak/themes/my-style
+      - ./keycloak-theme/my-style-dark:/opt/keycloak/themes/my-style-dark
+    env_file:
+      - .env
